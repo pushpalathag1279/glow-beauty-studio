@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow luxe Beauty Studio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    background:#ffffff;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    color:#d4af37;
+    font-size:38px;
+}
+
+header p{
+    color:#ddd;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* Hero Section */
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1400&q=80');
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:170px 20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* Sections */
+section{
+    padding:70px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:35px;
+    font-size:35px;
+}
+
+/* Services */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#f8f6f0;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d4af37;
+    font-weight:bold;
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* About */
+.about{
+    background:#f8f6f0;
+    text-align:center;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+    width:90%;
+    max-width:450px;
+    padding:12px;
+    margin:8px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    background:#d4af37;
+    color:black;
+    border:none;
+    padding:12px 30px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Glow luxe Beauty Studio</h1>
+    <p>Luxury Beauty & Bridal Services</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Luxury Beauty Experience</h1>
+    <p>Bridal Makeup • Hair Styling • Facials • Skincare</p>
+    <a href="#contact" class="btn">Book Appointment</a>
+</section>
+
+<section id="services">
+<div class="container">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Bridal Makeup</h3>
+<p>Professional bridal makeup for weddings and special occasions.</p>
+<div class="price">₹7,999</div>
+</div>
+
+<div class="card">
+<h3>Hair Styling</h3>
+<p>Modern haircuts, styling and hair treatments.</p>
+<div class="price">₹599</div>
+</div>
+
+<div class="card">
+<h3>Facial Treatment</h3>
+<p>Premium skincare treatments for glowing skin.</p>
+<div class="price">₹999</div>
+</div>
+
+<div class="card">
+<h3>Manicure & Pedicure</h3>
+<p>Luxury hand and foot care services.</p>
+<div class="price">₹799</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="container">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="bridal.jpg.jfif">
+<img src="facial.jpg.jfif">
+<img src="facial1.jpg.jfif">
+<img src="hero.jpg.avif">
+<img src="nail.jpg.jfif">
+<img src="hair.jpg">
+<img src="pedi.jpg">
+<img src="eye.jpg">
+<img src="haitst.jpg">
+<img src="pro.jpg">
+<img src="eyebrow.jpg">
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+
+<h2>About Us</h2>
+
+<p>
+At Glow luxe Beauty Studio, we provide premium beauty services,
+bridal makeup, hair styling, facials, skincare treatments and wellness
+solutions. Our expert beauticians ensure every client enjoys a luxurious
+and relaxing experience.
+</p>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<h2>Contact Us</h2>
+
+<p><strong>Phone:</strong> +91 98765 43210</p>
+<p><strong>Email:</strong> info@glowluxe.com</p>
+<p><strong>Address:</strong> Hyderabad, Telangana, India</p>
+
+<br>
+
+<form>
+<input type="text" placeholder="Your Name" required><br>
+
+<input type="email" placeholder="Your Email" required><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Glow Luxe Beauty Studio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
